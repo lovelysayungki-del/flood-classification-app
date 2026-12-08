@@ -1,0 +1,9 @@
+{
+  "model_name": "ResNet50",
+  "threshold": 0.55,
+  "image_size": [
+    224,
+    224
+  ],
+  "positive_class": "Berat"
+}
