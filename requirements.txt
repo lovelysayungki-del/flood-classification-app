@@ -1,5 +1,6 @@
 streamlit
 tensorflow==2.18.0
+pillow
 numpy
-Pillow
+pandas
 huggingface_hub
